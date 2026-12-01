@@ -383,6 +383,24 @@ section ul.equipo li img {
         max-width: 100%;
     }
 }
+
+.btn-whatsapp {
+    background: #25D366;
+    border-color: #25D366;
+    color: var(--noche);
+}
+
+.btn-whatsapp:hover,
+.btn-whatsapp:focus-visible {
+    background: var(--noche);
+    border-color: #25D366;
+    color: #25D366;
+}
+
+.info-contacto .btn-whatsapp {
+    margin: 0;
+}
+
 /* Contacto: formulario + tarjeta de información */
 .contacto-grid {
     display: grid;
@@ -686,6 +704,18 @@ header img {
 }
 
 /* ---------- Pie de página ---------- */
+
+footer a {
+    color: var(--bronce-claro);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+footer a:hover,
+footer a:focus-visible {
+    color: var(--piedra);
+}
 
 footer {
     display: flex;

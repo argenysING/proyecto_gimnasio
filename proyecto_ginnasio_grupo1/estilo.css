@@ -349,16 +349,40 @@ textarea:focus-visible {
 
 /* ---------- Nosotros y contacto ---------- */
 
-/* Equipo: fotos verticales, enfocadas en la cara */
+/* Equipo: 3 por fila y las demás centradas (3 + 2) */
 section ul.equipo {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
 }
 
+section ul.equipo li {
+    flex: 0 0 calc((100% - 4rem) / 3); /* 4rem = 2 gaps de 2rem */
+    max-width: calc((100% - 4rem) / 3);
+}
+
+/* Fotos verticales, enfocadas en la cara */
 section ul.equipo li img {
     aspect-ratio: 3 / 4;
     object-position: center top;
 }
 
+/* Tablet: 2 por fila */
+@media (max-width: 900px) {
+    section ul.equipo li {
+        flex: 0 0 calc((100% - 2rem) / 2);
+        max-width: calc((100% - 2rem) / 2);
+    }
+}
+
+/* Móvil: 1 por fila */
+@media (max-width: 600px) {
+    section ul.equipo li {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
 /* Contacto: formulario + tarjeta de información */
 .contacto-grid {
     display: grid;

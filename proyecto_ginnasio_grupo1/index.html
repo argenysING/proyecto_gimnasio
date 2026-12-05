@@ -3,16 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Titan Fitness: gimnasio en el Distrito Nacional con equipos modernos, entrenadores certificados, planes de membresía y tienda de productos.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_DO">
+    <meta property="og:title" content="Titan Fitness - Inicio">
+    <meta property="og:description" content="Titan Fitness: gimnasio en el Distrito Nacional con equipos modernos, entrenadores certificados, planes de membresía y tienda de productos.">
+    <script src="js/tema.js"></script>
     <title>Titan Fitness - Inicio</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-
+ 
+    <div class="barra-utilidades">
+        <span id="estado-gym">Cargando horario...</span>
+        <button type="button" id="btn-tema">🌙 Modo Oscuro</button>
+    </div>
+ 
     <header>
         <h1>Titan Fitness</h1>
         <img src="imagenes/imagen.png" alt="Logo de Titan Fitness" width="700" height="800">
         <p>Forjando disciplina, construyendo fuerza</p>
-        
+       
         <nav>
             <ul>
                  <li><a href="index.html" aria-current="page">Inicio</a></li>
@@ -24,9 +36,9 @@
             </ul>
         </nav>
     </header>
-
+ 
     <main>
-
+ 
         <section class="hero">
             <h2>Bienvenidos a nuestro centro de entrenamiento</h2>
             <p>El espacio diseñado para llevar tu rendimiento al siguiente nivel con equipamiento profesional y coaches certificados.</p>
@@ -34,7 +46,7 @@
             <br>
             <a href="contacto.html" class="btn-principal">Reserva tu clase de prueba gratis</a>
         </section>
-
+ 
         <section class="datos-rapidos">
             <div class="dato">
                 <h3>+50</h3>
@@ -53,52 +65,78 @@
                 <p>Miembros activos</p>
             </div>
         </section>
-
+ 
         <section class="categorias-preview">
             <h2>Nuestras Áreas de Entrenamiento</h2>
             <div class="contenedor-tarjetas">
                 <article class="tarjeta">
-                    <img src="imagenes/musculacion.jpg" alt="Área de musculación">
+                    <img loading="lazy" src="imagenes/musculacion.jpg" alt="Área de musculación">
                     <h3>Musculación</h3>
                     <p>Zona completa de pesas libres, racks y máquinas de fuerza.</p>
                 </article>
                 <article class="tarjeta">
-                    <img src="imagenes/cardio.jpg" alt="Área de cardio">
+                    <img loading="lazy" src="imagenes/cardio.jpg" alt="Área de cardio">
                     <h3>Cardio</h3>
                     <p>Caminadoras, elípticas y bicicletas para mejorar tu resistencia.</p>
                 </article>
                 <article class="tarjeta">
-                    <img src="imagenes/funcional.jpg" alt="Entrenamiento funcional">
+                    <img loading="lazy" src="imagenes/funcional.jpg" alt="Entrenamiento funcional">
                     <h3>Funcional</h3>
                     <p>Circuitos dinámicos enfocados en agilidad, potencia y quema de grasa.</p>
                 </article>
             </div>
             <a href="categorias.html" class="btn-secundario">Ver todas las categorías</a>
         </section>
-
+ 
         <section class="promo-destacada">
             <h2>¡Inscripción GRATIS este mes!</h2>
             <p>Trae a un amigo y ambos reciben un 20% de descuento en su primera mensualidad en Titan Fitness.</p>
             <a href="promociones.html" class="btn-principal">Ver promociones</a>
         </section>
-
+ 
         <section class="productos-preview">
             <h2>Lo Más Vendido en Nuestra Tienda</h2>
             <div class="contenedor-tarjetas">
                 <article class="tarjeta-producto">
-                    <img src="imagenes/proteina.jpg" alt="Proteína Whey">
+                    <img loading="lazy" src="imagenes/proteina.jpg" alt="Proteína Whey">
                     <h3>Proteína Whey 2lb</h3>
                     <p class="precio">RD$ 2,350</p>
                 </article>
                 <article class="tarjeta-producto">
-                    <img src="imagenes/guantes.jpg" alt="Guantes de entrenamiento">
+                    <img loading="lazy" src="imagenes/guantes.jpg" alt="Guantes de entrenamiento">
                     <h3>Guantes de entrenamiento</h3>
                     <p class="precio">RD$ 950</p>
                 </article>
             </div>
             <a href="productos.html" class="btn-secundario">Ir a la tienda</a>
         </section>
-
+ 
+    <section class="resenas">
+        <h2>Lo que dicen nuestros miembros</h2>
+        <p>Personas que ya entrenan con nosotros cuentan su experiencia.</p>
+ 
+        <div class="contenedor-tarjetas">
+                <article class="tarjeta resena">
+                    <p class="estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                    <p class="cita">“Llegué sin saber por dónde empezar y la rutina personalizada me dio un plan claro desde el primer día.”</p>
+                    <h3>María P.</h3>
+                    <p>Plan Trimestral</p>
+                </article>
+                <article class="tarjeta resena">
+                    <p class="estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                    <p class="cita">“Las clases grupales son lo mejor: buen ambiente y los instructores siempre están pendientes de la técnica.”</p>
+                    <h3>Carlos R.</h3>
+                    <p>Plan Mensual</p>
+                </article>
+                <article class="tarjeta resena">
+                    <p class="estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                    <p class="cita">“Como estudiante, el plan con descuento me permite entrenar sin salirme del presupuesto.”</p>
+                    <h3>Ana G.</h3>
+                    <p>Plan Estudiante</p>
+                </article>
+        </div>
+    </section>
+ 
         <section class="horarios-cta">
             <div class="horarios">
                 <h2>Horarios de Apertura</h2>
@@ -114,15 +152,18 @@
                 <a href="contacto.html" class="btn-principal">Contáctanos ahora</a>
             </div>
         </section>
-
+ 
     </main>
-
+ 
     <footer>
         <p>📍 Dirección: Av. Máximo Gómez, Distrito Nacional, República Dominicana</p>
         <p>💬 WhatsApp: <a href="https://wa.me/18095551234">(809) 555-1234</a></p>
         <p>📞 Teléfono: (809) 555-1234</p>
         <p>📱 Redes Sociales: @TitanFitnessRD en Instagram y Facebook</p>
     </footer>
-
+ 
+    <script src="js/carrito.js" defer></script>
+    <script src="js/interfaz.js" defer></script>
+ 
 </body>
 </html>

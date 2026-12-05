@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Titan Fitness: gimnasio en el Distrito Nacional con equipos modernos, entrenadores certificados, planes de membresía y tienda de productos.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_DO">
+    <meta property="og:title" content="Titan Fitness - Inicio">
+    <meta property="og:description" content="Titan Fitness: gimnasio en el Distrito Nacional con equipos modernos, entrenadores certificados, planes de membresía y tienda de productos.">
+    <script src="js/tema.js"></script>
+    <title>Titan Fitness - Inicio</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+ 
+    <div class="barra-utilidades">
+        <span id="estado-gym">Cargando horario...</span>
+        <button type="button" id="btn-tema">🌙 Modo Oscuro</button>
+    </div>
+ 
+    <header>
+        <h1>Titan Fitness</h1>
+        <img src="imagenes/imagen.png" alt="Logo de Titan Fitness" width="700" height="800">
+        <p>Forjando disciplina, construyendo fuerza</p>
+       
+        <nav>
+            <ul>
+                 <li><a href="index.html" aria-current="page">Inicio</a></li>
+                 <li><a href="categorias.html">Categorías</a></li>
+                 <li><a href="promociones.html">Promociones</a></li>
+                 <li><a href="productos.html">Productos</a></li>
+                 <li><a href="nosotros.html">Nosotros</a></li>
+                 <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+ 
+    <main>
+ 
+        <section class="hero">
+            <h2>Bienvenidos a nuestro centro de entrenamiento</h2>
+            <p>El espacio diseñado para llevar tu rendimiento al siguiente nivel con equipamiento profesional y coaches certificados.</p>
+            <img src="imagenes/vista interior.jpg" alt="Vista interior del gimnasio Titan Fitness con pesas y máquinas">
+            <br>
+            <a href="contacto.html" class="btn-principal">Reserva tu clase de prueba gratis</a>
+        </section>
+ 
+        <section class="datos-rapidos">
+            <div class="dato">
+                <h3>+50</h3>
+                <p>Máquinas de última generación</p>
+            </div>
+            <div class="dato">
+                <h3>+5</h3>
+                <p>Entrenadores certificados</p>
+            </div>
+            <div class="dato">
+                <h3>6 AM - 10 PM</h3>
+                <p>Horario flexible</p>
+            </div>
+            <div class="dato">
+                <h3>+500</h3>
+                <p>Miembros activos</p>
+            </div>
+        </section>
+ 
+        <section class="categorias-preview">
+            <h2>Nuestras Áreas de Entrenamiento</h2>
+            <div class="contenedor-tarjetas">
+                <article class="tarjeta">
+                    <img loading="lazy" src="imagenes/musculacion.jpg" alt="Área de musculación">
+                    <h3>Musculación</h3>
+                    <p>Zona completa de pesas libres, racks y máquinas de fuerza.</p>
+                </article>
+                <article class="tarjeta">
+                    <img loading="lazy" src="imagenes/cardio.jpg" alt="Área de cardio">
+                    <h3>Cardio</h3>
+                    <p>Caminadoras, elípticas y bicicletas para mejorar tu resistencia.</p>
+                </article>
+                <article class="tarjeta">
+                    <img loading="lazy" src="imagenes/funcional.jpg" alt="Entrenamiento funcional">
+                    <h3>Funcional</h3>
+                    <p>Circuitos dinámicos enfocados en agilidad, potencia y quema de grasa.</p>
+                </article>
+            </div>
+            <a href="categorias.html" class="btn-secundario">Ver todas las categorías</a>
+        </section>
+ 
+        <section class="promo-destacada">
+            <h2>¡Inscripción GRATIS este mes!</h2>
+            <p>Trae a un amigo y ambos reciben un 20% de descuento en su primera mensualidad en Titan Fitness.</p>
+            <a href="promociones.html" class="btn-principal">Ver promociones</a>
+        </section>
+ 
+        <section class="productos-preview">
+            <h2>Lo Más Vendido en Nuestra Tienda</h2>
+            <div class="contenedor-tarjetas">
+                <article class="tarjeta-producto">
+                    <img loading="lazy" src="imagenes/proteina.jpg" alt="Proteína Whey">
+                    <h3>Proteína Whey 2lb</h3>
+                    <p class="precio">RD$ 2,350</p>
+                </article>
+                <article class="tarjeta-producto">
+                    <img loading="lazy" src="imagenes/guantes.jpg" alt="Guantes de entrenamiento">
+                    <h3>Guantes de entrenamiento</h3>
+                    <p class="precio">RD$ 950</p>
+                </article>
+            </div>
+            <a href="productos.html" class="btn-secundario">Ir a la tienda</a>
+        </section>
+ 
+    <section class="resenas">
+        <h2>Lo que dicen nuestros miembros</h2>
+        <p>Personas que ya entrenan con nosotros cuentan su experiencia.</p>
+ 
+        <div class="contenedor-tarjetas">
+                <article class="tarjeta resena">
+                    <p class="estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                    <p class="cita">“Llegué sin saber por dónde empezar y la rutina personalizada me dio un plan claro desde el primer día.”</p>
+                    <h3>María P.</h3>
+                    <p>Plan Trimestral</p>
+                </article>
+                <article class="tarjeta resena">
+                    <p class="estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                    <p class="cita">“Las clases grupales son lo mejor: buen ambiente y los instructores siempre están pendientes de la técnica.”</p>
+                    <h3>Carlos R.</h3>
+                    <p>Plan Mensual</p>
+                </article>
+                <article class="tarjeta resena">
+                    <p class="estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                    <p class="cita">“Como estudiante, el plan con descuento me permite entrenar sin salirme del presupuesto.”</p>
+                    <h3>Ana G.</h3>
+                    <p>Plan Estudiante</p>
+                </article>
+        </div>
+    </section>
+ 
+        <section class="horarios-cta">
+            <div class="horarios">
+                <h2>Horarios de Apertura</h2>
+                <ul>
+                    <li><strong>Lunes a Viernes:</strong> 6:00 AM - 10:00 PM</li>
+                    <li><strong>Sábados:</strong> 7:00 AM - 6:00 PM</li>
+                    <li><strong>Domingos:</strong> 8:00 AM - 2:00 PM</li>
+                </ul>
+            </div>
+            <div class="cta-final">
+                <h2>¿Listo para empezar?</h2>
+                <p>Escríbenos hoy mismo y da el primer paso hacia tu mejor versión.</p>
+                <a href="contacto.html" class="btn-principal">Contáctanos ahora</a>
+            </div>
+        </section>
+ 
+    </main>
+ 
+    <footer>
+        <p>📍 Dirección: Av. Máximo Gómez, Distrito Nacional, República Dominicana</p>
+        <p>💬 WhatsApp: <a href="https://wa.me/18095551234">(809) 555-1234</a></p>
+        <p>📞 Teléfono: (809) 555-1234</p>
+        <p>📱 Redes Sociales: @TitanFitnessRD en Instagram y Facebook</p>
+    </footer>
+ 
+    <script src="js/carrito.js" defer></script>
+    <script src="js/interfaz.js" defer></script>
+ 
+</body>
+</html>
+ 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Planes de membresía y promociones en productos de Titan Fitness: mensual, trimestral, anual, estudiante, pareja y clase de prueba gratis.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_DO">
+    <meta property="og:title" content="Titan Fitness - Promociones">
+    <meta property="og:description" content="Planes de membresía y promociones en productos de Titan Fitness: mensual, trimestral, anual, estudiante, pareja y clase de prueba gratis.">
+    <script src="js/tema.js"></script>
+    <title>Titan Fitness - Promociones</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+ 
+    <div class="barra-utilidades">
+        <span id="estado-gym">Cargando horario...</span>
+        <button type="button" id="btn-tema">🌙 Modo Oscuro</button>
+    </div>
+ 
+    <header>
+        <h1>Titan Fitness</h1>
+        <p>Forjando disciplina, construyendo fuerza</p>
+ 
+        <nav>
+            <ul>
+                 <li><a href="index.html">Inicio</a></li>
+                 <li><a href="categorias.html">Categorías</a></li>
+                 <li><a href="promociones.html" aria-current="page">Promociones</a></li>
+                 <li><a href="productos.html">Productos</a></li>
+                 <li><a href="nosotros.html">Nosotros</a></li>
+                 <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+ 
+    <section>
+        <h2>Promociones y Planes</h2>
+        <p>Elige el plan que mejor se adapte a tu meta y empieza a entrenar hoy:</p>
+ 
+        <ul>
+            <li>
+                <img loading="lazy" src="imagenes/promo-mensual.jpg" alt="Plan mensual de Titan Fitness" width="320">
+                <span class="oferta">Más popular</span>
+                <h3>Plan Mensual</h3>
+                <p>Acceso ilimitado a todas las áreas del gimnasio y a las clases grupales durante 30 días.</p>
+                <p class="precio">RD$ 1,800 / mes</p>
+                <a class="boton" href="contacto.html">Quiero este plan</a>
+            </li>
+ 
+            <li>
+                <img loading="lazy" src="imagenes/promo-trimestral.jpg" alt="Plan trimestral de Titan Fitness" width="320">
+                <span class="oferta">Ahorra 10%</span>
+                <h3>Plan Trimestral</h3>
+                <p>Tres meses de acceso completo, con evaluación física inicial y una rutina personalizada.</p>
+                <p class="precio"><span class="precio-anterior">RD$ 5,400</span> RD$ 4,860 / 3 meses</p>
+                <a class="boton" href="contacto.html">Quiero este plan</a>
+            </li>
+ 
+            <li>
+                <img loading="lazy" src="imagenes/promo-anual.jpg" alt="Plan anual de Titan Fitness" width="320">
+                <span class="oferta">Mejor precio</span>
+                <h3>Plan Anual</h3>
+                <p>Un año completo de entrenamiento, con congelación de membresía y una sesión mensual con entrenador.</p>
+                <p class="precio"><span class="precio-anterior">RD$ 21,600</span> RD$ 16,000 / año</p>
+                <a class="boton" href="contacto.html">Quiero este plan</a>
+            </li>
+ 
+            <li>
+                <img loading="lazy" src="imagenes/promo-estudiante.jpg" alt="Plan estudiante de Titan Fitness" width="320">
+                <span class="oferta">-20% estudiantes</span>
+                <h3>Plan Estudiante</h3>
+                <p>Descuento especial presentando tu carnet estudiantil vigente. Acceso a todas las áreas.</p>
+                <p class="precio">RD$ 1,440 / mes</p>
+                <a class="boton" href="contacto.html">Quiero este plan</a>
+            </li>
+ 
+            <li>
+                <img loading="lazy" src="imagenes/promo-pareja.jpg" alt="Plan pareja de Titan Fitness" width="320">
+                <span class="oferta">2 personas</span>
+                <h3>Plan Pareja</h3>
+                <p>Entrena acompañado: dos membresías mensuales con un precio especial para ambos.</p>
+                <p class="precio">RD$ 3,200 / mes</p>
+                <a class="boton" href="contacto.html">Quiero este plan</a>
+            </li>
+ 
+            <li>
+                <img loading="lazy" src="imagenes/promo-clase-gratis.jpg" alt="Clase de prueba gratis en Titan Fitness" width="320">
+                <span class="oferta">Gratis este mes -20% de descuento trayendo a un amigo</span>
+                <h3>Clase de Prueba</h3>
+                <p>Conoce el gimnasio sin compromiso con una clase de prueba guiada por uno de nuestros instructores.</p>
+                <p class="precio">RD$ 0</p>
+                <a class="boton" href="contacto.html">Quiero este plan</a>
+            </li>
+        </ul>
+    </section>
+ 
+        <section>
+        <h2>Promociones en Productos</h2>
+        <p>Aprovecha estos descuentos en equipo, suplementos y ropa deportiva:</p>
+ 
+        <ul>
+            <li>
+                <img loading="lazy" src="imagenes/mancuernas.jpg" alt="Set de mancuernas ajustables" width="320">
+                <span class="oferta">-10%</span>
+                <h3>Mancuernas ajustables</h3>
+                <p>Set de 2 a 24 kg por mancuerna. Reemplaza más de diez pares de pesas.</p>
+                <p class="precio"><span class="precio-anterior">RD$ 14,500</span> RD$ 13,050</p>
+                <a class="boton" href="contacto.html">Consultar</a>
+            </li>
+ 
+            <li>
+                <img loading="lazy" src="imagenes/proteina.jpg" alt="Bote de proteína de suero" width="320">
+                <span class="oferta">-15%</span>
+                <h3>Proteína de suero 2 lb</h3>
+                <p>24 g de proteína por porción. Sabores chocolate y vainilla.</p>
+                <p class="precio"><span class="precio-anterior">RD$ 2,350</span> RD$ 1,998</p>
+                <a class="boton" href="contacto.html">Consultar</a>
+            </li>
+ 
+            <li>
+                <img loading="lazy" src="imagenes/Combo1.jpg" alt="Combo de proteína de suero, creatina y shaker" width="320">
+                <span class="oferta">Combo</span>
+                <h3>Combo Proteína + Creatina</h3>
+                <p>Lleva proteína de suero 2 lb y creatina monohidratada 300 g con precio especial.</p>
+                <p class="precio"><span class="precio-anterior">RD$ 4,250</span> RD$ 3,600</p>
+                <a class="boton" href="contacto.html">Consultar</a>
+            </li>
+ 
+            <li>
+                <img loading="lazy" src="imagenes/bandas-elasticas.jpg" alt="Set de bandas elásticas de resistencia" width="320">
+                <span class="oferta">2x1</span>
+                <h3>Bandas elásticas</h3>
+                <p>Cinco niveles de resistencia. Compra un set y llévate otro para compartir.</p>
+                <p class="precio">RD$ 1,200 <small>(2 sets)</small></p>
+                <a class="boton" href="contacto.html">Consultar</a>
+            </li>
+ 
+            <li>
+                <img loading="lazy" src="imagenes/guantes.jpg" alt="Guantes de entrenamiento" width="320">
+                <span class="oferta">Combo</span>
+                <h3>Combo Guantes + Poloche</h3>
+                <p>Guantes de entrenamiento y poloche deportivo manga larga a un solo precio.</p>
+                <p class="precio"><span class="precio-anterior">RD$ 2,400</span> RD$ 2,000</p>
+                <a class="boton" href="contacto.html">Consultar</a>
+            </li>
+ 
+            <li>
+                <img loading="lazy" src="imagenes/poloche.jpg" alt="Poloche deportivo de manga larga" width="320">
+                <span class="oferta">Socios</span>
+                <h3>Poloche deportivo</h3>
+                <p>Tela ligera que absorbe el sudor. Precio especial para miembros activos.</p>
+                <p class="precio"><span class="precio-anterior">RD$ 1,450</span> RD$ 1,200</p>
+                <a class="boton" href="contacto.html">Consultar</a>
+            </li>
+        </ul>
+    </section>
+ 
+    <footer>
+        <p>📍 Dirección: Av. Máximo Gómez, Distrito Nacional, República Dominicana</p>
+        <p>💬 WhatsApp: <a href="https://wa.me/18095551234">(809) 555-1234</a></p>
+        <p>📞 Teléfono: (809) 555-1234</p>
+        <p>📱 Redes Sociales: @TitanFitnessRD en Instagram y Facebook</p>
+    </footer>
+ 
+    <script src="js/carrito.js" defer></script>
+    <script src="js/interfaz.js" defer></script>
+ 
+</body>
+</html>
+ 

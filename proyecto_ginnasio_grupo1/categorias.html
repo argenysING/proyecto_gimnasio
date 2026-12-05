@@ -1,76 +1,129 @@
-2026-11-14 13:34:00.531 [info] [main] Log level: Info
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce las áreas de entrenamiento de Titan Fitness: musculación, cardio, funcional, máquinas guiadas, clases grupales y boxeo. Calcula tu IMC.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_DO">
+    <meta property="og:title" content="Titan Fitness - Categorías">
+    <meta property="og:description" content="Conoce las áreas de entrenamiento de Titan Fitness: musculación, cardio, funcional, máquinas guiadas, clases grupales y boxeo. Calcula tu IMC.">
+    <script src="js/tema.js"></script>
     <title>Titan Fitness - Categorías</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="estilo.css">
 </head>
+<body>
+    <div class="barra-utilidades">
+        <span id="estado-gym">Cargando horario...</span>
+        <button type="button" id="btn-tema">🌙 Modo Oscuro</button>
+    </div>
+ 
     <header>
         <h1>Titan Fitness</h1>
         <p>Forjando disciplina, construyendo fuerza</p>
-        
+       
         <nav>
             <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="promociones.html">Promociones</a></li>
-                <li><a href="categorias.html">Categorías</a></li>
-                <li><a href="productos.html">Productos</a></li>
-                <li><a href="nosotros.html">Nosotros</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
+                 <li><a href="index.html" >Inicio</a></li>
+                 <li><a href="categorias.html" aria-current="page">Categorías</a></li>
+                 <li><a href="promociones.html">Promociones</a></li>
+                 <li><a href="productos.html">Productos</a></li>
+                 <li><a href="nosotros.html">Nosotros</a></li>
+                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
-
+ 
     <section>
         <h2>Nuestras Categorías de Entrenamiento</h2>
         <p>Conoce las áreas y disciplinas de nuestro gimnasio moderno:</p>
-
+ 
         <ul>
             <li>
-                <img src="imagenes/musculacion.jpg" alt="Zona de Musculación y Peso Libre" width="320">
+                <img loading="lazy" src="imagenes/musculacion.jpg" alt="Zona de Musculación y Peso Libre" width="320">
                 <h3>Musculación y Peso Libre</h3>
                 <p>Zona para levantamiento pesado con mancuernas de 2.5 a 60 kg, barras olímpicas, discos bumper y racks de potencia para ganar masa muscular.</p>
             </li>
-
+ 
             <li>
-                <img src="imagenes/cardio.jpg" alt="Área de Cardio Inteligente" width="320">
+                <img loading="lazy" src="imagenes/cardio.jpg" alt="Área de Cardio Inteligente" width="320">
                 <h3>Cardio Inteligente</h3>
                 <p>Caminadoras con pantallas táctiles, elípticas, escaladoras StairMaster y remos de aire para mejorar la resistencia y la salud cardiovascular.</p>
             </li>
-
+ 
             <li>
-                <img src="imagenes/funcional.jpg" alt="Zona de Entrenamiento Funcional" width="320">
+                <img loading="lazy" src="imagenes/funcional.jpg" alt="Zona de Entrenamiento Funcional" width="320">
                 <h3>Entrenamiento Funcional</h3>
                 <p>Pista de césped sintético, trineos de empuje, cuerdas de combate (battle ropes) y kettlebells para fuerza, agilidad y acondicionamiento HIIT.</p>
             </li>
-
+ 
             <li>
-                <img src="imagenes/maquinas-fuerza.jpg" alt="Máquinas Guiadas de Fuerza" width="320">
+                <img loading="lazy" src="imagenes/maquinas-fuerza.jpg" alt="Máquinas Guiadas de Fuerza" width="320">
                 <h3>Máquinas Guiadas</h3>
                 <p>Equipamiento selectorizado y poleas ergonómicas diseñadas para aislar grupos musculares con la máxima seguridad y control articular.</p>
             </li>
-
+ 
             <li>
-                <img src="imagenes/clases-grupales.jpg" alt="Salón de Clases Grupales y Cycling" width="320">
+                <img loading="lazy" src="imagenes/clases-grupales.jpg" alt="Salón de Clases Grupales y Cycling" width="320">
                 <h3>Clases Grupales</h3>
                 <p>Salón climatizado con iluminación dinámica para sesiones guiadas de Spinning, Zumba, Pilates y Yoga dirigidas por instructores certificados.</p>
             </li>
-
+ 
             <li>
-                <img src="imagenes/boxeo-combate.jpg" alt="Zona de Combate y Boxeo" width="320">
+                <img loading="lazy" src="imagenes/boxeo-combate.jpg" alt="Zona de Combate y Boxeo" width="320">
                 <h3>Boxeo y Combate</h3>
                 <p>Espacio equipado con ring reglamentario, sacos pesados de cuero y peras de velocidad para entrenamiento cardiovascular y descarga de energía.</p>
             </li>
         </ul>
     </section>
-
-</body>
+ 
+    <section class="calculadora">
+        <h2>Calculadora de IMC y calorías</h2>
+        <p>Calcula tu índice de masa corporal y las calorías que gastas al día para mantener tu peso.</p>
+ 
+        <form id="form-imc" class="form-centrado" action="#">
+            <div class="campos-2">
+                <div>
+                    <label for="imc-sexo">Sexo</label>
+                    <select id="imc-sexo" name="sexo"><option value="h">Hombre</option><option value="m">Mujer</option></select>
+                </div>
+                <div>
+                    <label for="imc-edad">Edad (años)</label>
+                    <input type="number" id="imc-edad" name="edad" inputmode="numeric">
+                </div>
+                <div>
+                    <label for="imc-peso">Peso (kg)</label>
+                    <input type="number" id="imc-peso" name="peso" step="0.1" inputmode="decimal">
+                </div>
+                <div>
+                    <label for="imc-altura">Altura (cm)</label>
+                    <input type="number" id="imc-altura" name="altura" inputmode="numeric">
+                </div>
+            </div>
+            <div>
+                <label for="imc-actividad">Nivel de actividad</label>
+                <select id="imc-actividad" name="actividad">
+                    <option value="1.2">Sedentario (poco o nada de ejercicio)</option>
+                    <option value="1.375">Ligero (1 a 3 días por semana)</option>
+                    <option value="1.55">Moderado (3 a 5 días por semana)</option>
+                    <option value="1.725">Alto (6 a 7 días por semana)</option>
+                </select>
+            </div>
+            <button type="submit">Calcular</button>
+            <div id="resultado-imc" class="resultado" role="status" hidden></div>
+        </form>
+    </section>
+ 
     <footer>
         <p>📍 Dirección: Av. Máximo Gómez, Distrito Nacional, República Dominicana</p>
+        <p>💬 WhatsApp: <a href="https://wa.me/18095551234">(809) 555-1234</a></p>
         <p>📞 Teléfono: (809) 555-1234</p>
         <p>📱 Redes Sociales: @TitanFitnessRD en Instagram y Facebook</p>
     </footer>
-
+ 
+    <script src="js/carrito.js" defer></script>
+    <script src="js/interfaz.js" defer></script>
+ 
 </body>
 </html>

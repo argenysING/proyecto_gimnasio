@@ -3,10 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Misión, visión y equipo de Titan Fitness, el centro de entrenamiento del Distrito Nacional.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_DO">
+    <meta property="og:title" content="Titan Fitness - Nosotros">
+    <meta property="og:description" content="Misión, visión y equipo de Titan Fitness, el centro de entrenamiento del Distrito Nacional.">
+    <script src="js/tema.js"></script>
     <title>Titan Fitness - Nosotros</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+
+    <div class="barra-utilidades">
+        <span id="estado-gym">Cargando horario...</span>
+        <button type="button" id="btn-tema">🌙 Modo Oscuro</button>
+    </div>
 
     <header>
         <h1>Titan Fitness</h1>
@@ -30,36 +42,36 @@
         <p><strong>Misión:</strong> acompañar a cada persona en su camino hacia una vida más fuerte y saludable, con instalaciones modernas y entrenadores certificados.</p>
         <p><strong>Visión:</strong> ser el centro de entrenamiento de referencia en la República Dominicana.</p>
 
-        <img src="imagenes/equipo_completo.jpg" alt="Equipo y miembros de Titan Fitness en el gimnasio">
+        <img loading="lazy" src="imagenes/equipo_completo.jpg" alt="Equipo y miembros de Titan Fitness en el gimnasio">
 
         <h3>Nuestro equipo</h3>
         <ul class="equipo">
             <li>
-                <img src="imagenes/director.jpg" alt="Director y entrenador principal de Titan Fitness" width="320">
+                <img loading="lazy" src="imagenes/director.jpg" alt="Director y entrenador principal de Titan Fitness" width="320">
                 <h3>Anderson Argenis</h3>
                 <p>Director y Entrenador Principal</p>
             </li>
 
             <li>
-                <img src="imagenes/grupal.jpg" alt="Instructor de clases grupales de Titan Fitness" width="320">
+                <img loading="lazy" src="imagenes/grupal.jpg" alt="Instructor de clases grupales de Titan Fitness" width="320">
                 <h3>Jose Luis Rodríguez</h3>
                 <p>Instructor de Clases Grupales</p>
             </li>
 
             <li>
-                <img src="imagenes/funcionales.jpg" alt="Coach de entrenamiento funcional de Titan Fitness" width="320">
+                <img loading="lazy" src="imagenes/funcionales.jpg" alt="Coach de entrenamiento funcional de Titan Fitness" width="320">
                 <h3>Jeral Antonio Mota</h3>
                 <p>Coach de Entrenamiento Funcional</p>
             </li>
 
             <li>
-                <img src="imagenes/nutricion.jpg" alt="Especialista en nutrición deportiva de Titan Fitness" width="320">
+                <img loading="lazy" src="imagenes/nutricion.jpg" alt="Especialista en nutrición deportiva de Titan Fitness" width="320">
                 <h3>Karen Silvestre</h3>
                 <p>Nutrición Deportiva</p>
             </li>
 
              <li>
-                <img src="imagenes/servicio_clientes.jpg" alt="Servicio al cliente de Titan Fitness" width="320">
+                <img loading="lazy" src="imagenes/servicio_clientes.jpg" alt="Servicio al cliente de Titan Fitness" width="320">
                 <h3>Jose Valdez</h3>
                 <p>Servicio al Cliente</p>
             </li>
@@ -72,6 +84,9 @@
         <p>📞 Teléfono: (809) 555-1234</p>
         <p>📱 Redes Sociales: @TitanFitnessRD en Instagram y Facebook</p>
     </footer>
+
+    <script src="js/carrito.js" defer></script>
+    <script src="js/interfaz.js" defer></script>
 
 </body>
 </html>

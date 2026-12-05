@@ -349,14 +349,56 @@ textarea:focus-visible {
 
 /* ---------- Nosotros y contacto ---------- */
 
-/* Equipo: fotos verticales, enfocadas en la cara */
+/* Equipo: 3 por fila y las demás centradas (3 + 2) */
 section ul.equipo {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
 }
 
+section ul.equipo li {
+    flex: 0 0 calc((100% - 4rem) / 3); /* 4rem = 2 gaps de 2rem */
+    max-width: calc((100% - 4rem) / 3);
+}
+
+/* Fotos verticales, enfocadas en la cara */
 section ul.equipo li img {
     aspect-ratio: 3 / 4;
     object-position: center top;
+}
+
+/* Tablet: 2 por fila */
+@media (max-width: 900px) {
+    section ul.equipo li {
+        flex: 0 0 calc((100% - 2rem) / 2);
+        max-width: calc((100% - 2rem) / 2);
+    }
+}
+
+/* Móvil: 1 por fila */
+@media (max-width: 600px) {
+    section ul.equipo li {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+.btn-whatsapp {
+    background: #25D366;
+    border-color: #25D366;
+    color: var(--noche);
+}
+
+.btn-whatsapp:hover,
+.btn-whatsapp:focus-visible {
+    background: var(--noche);
+    border-color: #25D366;
+    color: #25D366;
+}
+
+.info-contacto .btn-whatsapp {
+    margin: 0;
 }
 
 /* Contacto: formulario + tarjeta de información */
@@ -428,7 +470,252 @@ iframe {
     box-shadow: 14px 14px 0 var(--bronce);
 }
 
+/* ---------- Página de inicio (index.html) ---------- */
+
+/* <main> toma el lugar de las secciones como bloque que crece (pie siempre abajo) */
+main {
+    flex: 1;
+    width: 100%;
+}
+
+/* Logo del encabezado: se ve completo, sin recortes */
+header img {
+    max-width: min(100%, 320px);
+    height: auto;
+    margin: 1.75rem auto 0;
+    object-fit: contain;
+}
+
+/* Botones: principal (relleno bronce) y secundario (contorno) */
+.btn-principal,
+.btn-secundario {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    border: 2px solid var(--bronce);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-principal {
+    background: var(--bronce);
+    color: var(--noche);
+}
+
+.btn-principal:hover,
+.btn-principal:focus-visible {
+    background: var(--noche);
+    border-color: var(--bronce-claro);
+    color: var(--bronce-claro);
+}
+
+.btn-secundario {
+    background: transparent;
+    border-color: var(--noche);
+    color: var(--noche);
+}
+
+.btn-secundario:hover,
+.btn-secundario:focus-visible {
+    background: var(--noche);
+    color: var(--piedra);
+}
+
+/* Portada: el <br> del HTML se sustituye por margen */
+.hero br {
+    display: none;
+}
+
+.hero .btn-principal {
+    margin-top: 3rem;
+}
+
+/* Franja de datos rápidos (a todo el ancho) */
+.datos-rapidos {
+    max-width: none;
+    flex: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    padding: 3rem max(1.5rem, calc((100% - 1200px) / 2 + 1.5rem));
+    background: var(--noche);
+    border-top: 4px solid var(--bronce);
+    border-bottom: 4px solid var(--bronce);
+}
+
+.dato {
+    padding: 0.5rem 1rem;
+}
+
+.dato h3 {
+    margin: 0 0 0.35rem;
+    font-size: clamp(1.4rem, 2.4vw, 2rem);
+    letter-spacing: 0.04em;
+    text-wrap: balance;
+    color: var(--bronce-claro);
+}
+
+.dato p {
+    margin: 0;
+    color: var(--piedra);
+    font-size: 0.98rem;
+    letter-spacing: 0.04em;
+}
+
+/* Contenedor de tarjetas (áreas y productos destacados) */
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+    text-align: left;
+}
+
+/* Solo 2 productos: tarjetas de ancho fijo y centradas */
+.productos-preview .contenedor-tarjetas {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 380px));
+    justify-content: center;
+}
+
+.tarjeta,
+.tarjeta-producto {
+    text-align: left;
+}
+
+.tarjeta-producto .precio {
+    margin-top: auto;
+}
+
+/* Promoción destacada (a todo el ancho) */
+.promo-destacada {
+    max-width: none;
+    flex: none;
+    padding: 4.5rem max(1.5rem, calc((100% - 1200px) / 2 + 1.5rem));
+    background: linear-gradient(135deg, var(--noche), var(--acero));
+    border-top: 4px solid var(--bronce);
+    border-bottom: 4px solid var(--bronce);
+}
+
+.promo-destacada h2 {
+    color: var(--piedra);
+}
+
+.promo-destacada > p {
+    max-width: 52ch;
+    margin: 0 auto 2rem;
+    color: var(--piedra);
+}
+
+/* Horarios + llamada final a la acción */
+.horarios-cta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 2rem;
+    align-items: stretch;
+}
+
+.horarios,
+.cta-final {
+    padding: 2.5rem 2rem;
+    border-top: 4px solid var(--bronce);
+    box-shadow: 0 2px 8px rgba(14, 26, 43, 0.08);
+}
+
+.horarios {
+    background: var(--blanco);
+    text-align: left;
+}
+
+.horarios h2 {
+    max-width: none;
+    margin: 0 0 1.25rem;
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+}
+
+/* Anula el estilo de tarjeta que reciben las listas dentro de <section> */
+.horarios ul {
+    display: block;
+}
+
+.horarios li {
+    display: block;
+    padding: 0.8rem 0;
+    background: transparent;
+    border-top: 0;
+    border-bottom: 1px solid rgba(36, 54, 77, 0.15);
+    box-shadow: none;
+    transform: none;
+    transition: none;
+    color: var(--acero);
+}
+
+.horarios li:last-child {
+    border-bottom: 0;
+}
+
+.horarios li:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.cta-final {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--noche);
+    text-align: center;
+}
+
+.cta-final h2 {
+    margin-bottom: 1rem;
+    color: var(--piedra);
+}
+
+.cta-final p {
+    margin: 0 0 1.75rem;
+    color: var(--piedra);
+}
+
+@media (max-width: 600px) {
+    .hero .btn-principal {
+        margin-top: 2.25rem;
+    }
+
+    .datos-rapidos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem 0.5rem;
+        padding-top: 2.25rem;
+        padding-bottom: 2.25rem;
+    }
+
+    .promo-destacada {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+
+    .horarios,
+    .cta-final {
+        padding: 2rem 1.25rem;
+    }
+}
+
 /* ---------- Pie de página ---------- */
+
+footer a {
+    color: var(--bronce-claro);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+footer a:hover,
+footer a:focus-visible {
+    color: var(--piedra);
+}
 
 footer {
     display: flex;
@@ -472,6 +759,8 @@ footer p {
 
 @media (prefers-reduced-motion: reduce) {
     nav a,
+    .btn-principal,
+    .btn-secundario,
     section li {
         transition: none;
     }
